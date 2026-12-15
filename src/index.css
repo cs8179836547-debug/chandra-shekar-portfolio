@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-main: #020712;
+    --bg-navy: #071936;
+    --bg-secondary-navy: #0B254B;
+    --electric-blue: #168BFF;
+    --bright-azure: #38BDF8;
+    --neon-cyan: #00DFFF;
+    --ice-blue: #BAE6FD;
+    --text-main: #F0F9FF;
+    --text-secondary: #A5C8E4;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: #020712;
+    color-scheme: dark;
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #020712;
+    background-image:
+      radial-gradient(ellipse 80% 55% at 75% 18%, rgba(22, 139, 255, 0.24) 0%, transparent 65%),
+      radial-gradient(ellipse 65% 50% at 15% 75%, rgba(0, 223, 255, 0.14) 0%, transparent 65%),
+      linear-gradient(180deg, #030A18 0%, #051329 50%, #020712 100%);
+    color: #F0F9FF;
+  }
+
+  section[id] {
+    scroll-margin-top: 5.25rem;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+  }
+
+  .font-mono-code {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+/* Layered Holographic Sapphire Glass Card Theme */
+.ref-glass {
+  background: linear-gradient(
+    145deg,
+    rgba(16, 48, 92, 0.72) 0%,
+    rgba(8, 26, 54, 0.84) 55%,
+    rgba(4, 15, 34, 0.92) 100%
+  );
+  border: 1px solid rgba(56, 189, 248, 0.42);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  box-shadow:
+    0 22px 56px rgba(2, 8, 22, 0.85),
+    0 0 32px rgba(22, 139, 255, 0.16),
+    inset 0 1px 0 rgba(186, 230, 253, 0.3),
+    inset 0 -1px 0 rgba(0, 223, 255, 0.14);
+}
+
+.ref-glass:hover {
+  border-color: rgba(0, 223, 255, 0.82);
+  box-shadow:
+    0 26px 68px rgba(2, 8, 22, 0.92),
+    0 0 42px rgba(0, 223, 255, 0.28),
+    inset 0 1px 0 rgba(224, 242, 254, 0.45),
+    inset 0 -1px 0 rgba(0, 223, 255, 0.25);
+}
+
+/* Soft circular portrait edge melt preserving realistic face skin tones */
+.portrait-feathered {
+  -webkit-mask-image: radial-gradient(
+    ellipse 68% 72% at 52% 48%,
+    #000000 52%,
+    rgba(0, 0, 0, 0.55) 72%,
+    transparent 96%
+  );
+  mask-image: radial-gradient(
+    ellipse 68% 72% at 52% 48%,
+    #000000 52%,
+    rgba(0, 0, 0, 0.55) 72%,
+    transparent 96%
+  );
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #020712;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #168BFF, #00DFFF);
+  border-radius: 9999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
