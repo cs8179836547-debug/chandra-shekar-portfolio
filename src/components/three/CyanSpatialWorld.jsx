@@ -146,7 +146,10 @@ export default function CyanSpatialWorld({ activeProjectIndex }) {
   const [webglAvailable, setWebglAvailable] = useState(true);
 
   useEffect(() => {
-    const onResize = () => setIsMobile(window.innerWidth < 768);
+    const onResize = () => {
+      setIsMobile(window.innerWidth < 1024);
+      ScrollTrigger.refresh();
+    };
     onResize();
     window.addEventListener('resize', onResize, { passive: true });
 

@@ -12,26 +12,23 @@ export default function Skills() {
   return (
     <section
       id="skills"
-      className="pointer-events-none relative min-h-screen flex items-center py-24"
+      className="pointer-events-none relative py-14 sm:py-20 lg:min-h-screen flex items-center lg:py-24"
     >
       <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-          <div className="pointer-events-auto lg:col-span-6 space-y-6">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center">
+          <div className="pointer-events-auto lg:col-span-6 space-y-5 sm:space-y-6">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.5 }}
             >
-              <span className="inline-flex items-center gap-2 rounded-full border border-[#00BFFF]/45 bg-[#07172B]/80 px-3.5 py-1 font-mono-code text-xs text-[#80DFFF]">
-                Skills
-              </span>
-              <h2 className="mt-4 font-display text-3xl sm:text-4xl font-bold tracking-tight text-[#EAF7FF]">
+              <h2 className="font-display text-2xl sm:text-4xl font-bold tracking-tight text-[#EAF7FF]">
                 Programming &amp; Technical Areas
               </h2>
             </motion.div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-4">
               {SKILL_CATEGORIES.map((category, idx) => {
                 const Icon = CATEGORY_ICONS[category.id] || Code;
                 return (
@@ -39,7 +36,7 @@ export default function Skills() {
                     key={category.id}
                     delay={idx * 0.08}
                     tiltIntensity={7}
-                    className="rounded-2xl p-5"
+                    className="rounded-2xl p-4 sm:p-5"
                   >
                     <div className="space-y-3">
                       <div className="flex items-center gap-2.5">
@@ -66,7 +63,7 @@ export default function Skills() {
             </div>
           </div>
 
-          <div className="lg:col-span-6 min-h-[260px] lg:min-h-[380px]" />
+          <div className="hidden lg:block lg:col-span-6 lg:min-h-[380px]" />
         </div>
       </div>
     </section>

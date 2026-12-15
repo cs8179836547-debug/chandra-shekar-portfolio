@@ -58,9 +58,9 @@ export default function GlassCard3D({
   return (
     <MotionTag
       ref={cardRef}
-      initial={{ opacity: 0, y: 28, rotateX: 8, scale: 0.96 }}
+      initial={{ opacity: 0, y: 24, rotateX: 6, scale: 0.97 }}
       whileInView={{ opacity: 1, y: 0, rotateX: 0, scale: 1 }}
-      viewport={{ once: true, amount: 0.18 }}
+      viewport={{ once: true, amount: 0.08 }}
       transition={{
         type: 'spring',
         stiffness: 200,

@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Hexagon, Menu, X } from 'lucide-react';
-import { PROFILE } from '../data/profile';
+import { Menu, X } from 'lucide-react';
 
 const NAV_ITEMS = [
   { id: 'home', label: 'Home', href: '#home' },
@@ -45,19 +44,9 @@ export default function Navbar() {
     >
       <nav
         aria-label="Primary navigation"
-        className="mx-auto flex max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8 h-16 sm:h-18"
+        className="mx-auto flex max-w-7xl items-center justify-end lg:justify-between px-4 sm:px-6 lg:px-8 h-14 sm:h-16"
       >
-        <a
-          href="#home"
-          className="inline-flex items-center gap-2.5 text-[#EAF7FF] focus:outline-none"
-        >
-          <span className="flex h-9 w-9 items-center justify-center rounded-xl border border-[#00DFFF]/50 bg-[#07172B]/80 text-[#00DFFF] shadow-[0_0_18px_rgba(0,223,255,0.22)]">
-            <Hexagon className="h-4 w-4" />
-          </span>
-          <span className="font-display text-lg font-bold tracking-wider">
-            {PROFILE.monogram}
-          </span>
-        </a>
+        <div className="hidden lg:block lg:w-28" aria-hidden="true" />
 
         <ul className="hidden lg:flex items-center gap-1 rounded-full border border-[#00BFFF]/30 bg-[#07172B]/70 px-2.5 py-1.5 backdrop-blur-xl">
           {NAV_ITEMS.map((item) => {

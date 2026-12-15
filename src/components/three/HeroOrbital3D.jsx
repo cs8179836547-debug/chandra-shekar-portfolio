@@ -39,8 +39,8 @@ export default function HeroOrbital3D({ isMobile = false }) {
   });
 
   const posX = isMobile ? 0 : 2.1;
-  const posY = isMobile ? -1.15 : 0.08;
-  const scaleBase = isMobile ? 0.68 : 1.02;
+  const posY = isMobile ? -0.92 : 0.08;
+  const scaleBase = isMobile ? 0.62 : 1.02;
 
   return (
     <group position={[posX, posY, 0]} scale={scaleBase}>

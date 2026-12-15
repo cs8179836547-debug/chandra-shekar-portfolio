@@ -3,8 +3,8 @@ import { PROFILE } from '../data/profile';
 
 export default function Footer() {
   return (
-    <footer className="relative z-10 border-t border-[#00BFFF]/20 bg-[#030914]/92 backdrop-blur-xl py-8">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-5 text-xs text-[#A9C4DA]">
+    <footer className="relative z-10 border-t border-[#00BFFF]/20 bg-[#030914]/92 backdrop-blur-xl py-6 sm:py-8">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-4 sm:gap-5 text-xs text-[#A9C4DA]">
         <div className="flex items-center gap-3 text-center md:text-left">
           <Hexagon className="h-4 w-4 text-[#00DFFF] shrink-0" />
           <div>
